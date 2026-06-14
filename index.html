@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>领地 - Territory</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <h1>领地 Territory</h1>
+    <div id="game-info">
+      <div id="card-count">剩余卡牌: 10</div>
+      <div id="hand-label">手牌:</div>
+      <div id="hand"></div>
+      <div id="used-count">已用卡牌: 0</div>
+      <div id="marked-count">已标记: 0 / 25</div>
+      <div id="message"></div>
+    </div>
+    <div id="board"></div>
+    <div id="controls">
+      <button id="new-game-btn">新游戏</button>
+      <button id="undo-btn" disabled>撤销</button>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>

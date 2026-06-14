@@ -1,0 +1,160 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #1a1a2e;
+  color: #eee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+#app {
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #e94560;
+}
+
+#game-info {
+  margin-bottom: 20px;
+}
+
+#hand {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 10px 0;
+  min-height: 80px;
+}
+
+.card {
+  width: 90px;
+  height: 70px;
+  background: #16213e;
+  border: 2px solid #0f3460;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: bold;
+  font-size: 0.9rem;
+  color: #e94560;
+  user-select: none;
+}
+
+.card:hover {
+  border-color: #e94560;
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(233, 69, 96, 0.3);
+}
+
+.card.selected {
+  border-color: #e94560;
+  background: #0f3460;
+  transform: translateY(-4px);
+}
+
+.card .card-desc {
+  font-size: 0.65rem;
+  color: #aaa;
+  margin-top: 4px;
+}
+
+#board {
+  display: grid;
+  grid-template-columns: repeat(5, 70px);
+  grid-template-rows: repeat(5, 70px);
+  gap: 4px;
+  justify-content: center;
+  margin: 20px auto;
+}
+
+.cell {
+  width: 70px;
+  height: 70px;
+  background: #16213e;
+  border: 2px solid #0f3460;
+  border-radius: 6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.5rem;
+  transition: all 0.2s;
+  position: relative;
+}
+
+.cell.marked {
+  background: #0f3460;
+  border-color: #e94560;
+}
+
+.cell.current {
+  background: #533483;
+  border-color: #e94560;
+  box-shadow: 0 0 16px rgba(233, 69, 96, 0.8);
+}
+
+.cell.highlight {
+  background: #1a3a5c;
+  border-color: #e94560;
+  cursor: pointer;
+}
+
+.cell.highlight:hover {
+  background: #0f3460;
+}
+
+#controls {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+button {
+  padding: 10px 24px;
+  border: none;
+  border-radius: 6px;
+  background: #0f3460;
+  color: #eee;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+button:hover {
+  background: #e94560;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+#message {
+  margin-top: 10px;
+  min-height: 24px;
+  color: #e94560;
+  font-weight: bold;
+}
+
+#card-count, #used-count, #marked-count {
+  display: inline-block;
+  margin: 0 10px;
+  font-size: 0.9rem;
+  color: #aaa;
+}
